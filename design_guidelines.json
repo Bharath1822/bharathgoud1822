@@ -1,0 +1,34 @@
+{
+  "app_type": "dashboard",
+  "theme": "dark",
+  "typography": {
+    "heading_font": "Outfit",
+    "body_font": "IBM Plex Sans",
+    "mono_font": "JetBrains Mono"
+  },
+  "colors": {
+    "primary": "#10B981",
+    "primary_hover": "#059669",
+    "background": "#090D16",
+    "card_background": "#111827",
+    "border_color": "#1F2937",
+    "text_main": "#F3F4F6",
+    "text_muted": "#9CA3AF",
+    "accent_warning": "#F59E0B",
+    "accent_danger": "#EF4444",
+    "accent_info": "#3B82F6"
+  },
+  "components": [
+    "CityInteractiveMap",
+    "BinDataManagement",
+    "MlPredictionDashboard",
+    "RouteOptimizer",
+    "AnalyticsCharts",
+    "AlertsAndReports"
+  ],
+  "image_urls": {
+    "hero_banner": "https://images.unsplash.com/photo-1708924908152-aa8df3576b86?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njl8MHwxfHNlYXJjaHwxfHxzbWFydCUyMGNpdHklMjB3YXN0ZSUyMG1hbmFnZW1lbnQlMjByZWN5Y2xpbmclMjBiaW4lMjBpb3R8ZW58MHx8fHwxNzg2MjczNTgwfDA&ixlib=rb-4.1.0&q=85",
+    "bin_sample": "https://images.unsplash.com/photo-1661554740230-6cb1749eaedb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxyZWN5Y2xpbmclMjBiaW4lMjBnYXJiYWdlJTIwY29udGFpbmVyJTIwY2l0eSUyMHN0cmVetHxlbnwwfHx8fDE3ODYyNzM1ODN8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "instructions_to_main_agent": "Build a state-of-the-art Smart Waste Management System dashboard featuring live interactive map simulation, IoT bin inventory with CSV upload/export, Random Forest ML fill-level forecasting, multi-stop route optimization engine, analytics charts with Recharts, and real-time alert dispatching. Ensure all interactive elements include data-testid attributes and comply with contrast and styling requirements."
+}
